@@ -24,6 +24,15 @@ The author installed the free enterprise version on Ubuntu 18.04.2
      chmod 755 installer.sh
      sudo sh installer.sh
 ```
+* The install script will do a preflight check. Assuming all goes well: 
+* Choose Install CyberPanel
+* Choose the installation server nearest your server
+* Answer Yes to the remaining options unless you have a reason to not
+* The Complete Installation Process takes 5-10 mins, you should see similar screen like the one below with the administrator login detail:
+
+[TODO show typical login details]
+
+* Log into CyberPanel and behold
 
 
 
