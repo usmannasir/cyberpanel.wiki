@@ -15,7 +15,7 @@ CyberPanel (CP) is designed to control servers running LiteSpeed Web Server (LSW
 
 Recommended use cases include: active blogs (with complex editorial workflow), large directory sites, high volume eCommerce sites, and active user communities (e.g. forums). Most anything that would get you kicked off of shared hosting for consuming too many resources.
 
-Here is a List of Services Installed by CP. You can deactivate the ones you do not need and run others you might prefer outside of CP's control.
+Here is a [List of Services Installed by CP](../wiki/Services-Installed-by-CyberPanel). You can [deactivate the ones you do not need](../wiki/Removing-Services) and run others you might prefer outside of CP's control.
 
 ## Which LSWS Supports These Use Cases
 
