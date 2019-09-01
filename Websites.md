@@ -1,8 +1,6 @@
 # Creating Websites
 
-After all the preliminary steps you are finally ready to setup your website and get 
-
-The reason you leased a server and installed CyberPanel was likely to create a website, right. So let's get to it. Well, almost. If you will be hosting multiple users, you may need to create some user accounts. If you will be hosting a lot of users, you may want to create some packages of resource limits to save some typing. We'll wait here while you tend to those details.
+The reason you leased a server and installed CyberPanel was likely to create a website, right? So let's get to it. Well, almost. If you will be hosting multiple users, you will need to create accounts for those users. If you will be hosting a lot of users, you may want to create some packages of resource limits that you can later assign to users to save some typing. We'll wait here while you tend to those details.
 
 OK, you're back.
 
