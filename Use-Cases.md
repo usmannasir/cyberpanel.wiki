@@ -1,3 +1,5 @@
+[TODO - Add links to CP and LST website]
+
 # What Can You Do With CyberPanel?
 
 CyberPanel (CP) is a server management tool. However, with the exception of the CP development team, no one leases a server with the sole intent of running CP but rather to run a high performance website/web service. In the current vernacular, the _use cases_. So the question we are going to answer here are:
