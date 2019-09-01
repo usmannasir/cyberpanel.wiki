@@ -11,7 +11,7 @@ CyberPanel (CP) is a server management tool. However, with the exception of the 
 
 ## Out of the Box
 
-CyberPanel (CP) is designed to control servers running LiteSpeed Web Server (LSWS) so supports most any PHP application that runs on the LAMP/LEMP stacks. Those stand for Linux, Apache, and PHP/Linux Nginx, MySQL, PHP respectively. There a number of popular 1-step installable apps such as WordPress available at the push of a button.
+CyberPanel (CP) is designed to control servers running LiteSpeed Web Server (LSWS) so supports most any PHP application that runs on the LAMP/LEMP stacks. Those stand for Linux, Apache, and PHP/Linux Nginx, MySQL, PHP respectively. CP has a number of popular [1-step installable apps](../wiki/Popular-Apps-1-Click-Install) such as WordPress available at the push of a button to get you off to a quick start..
 
 Recommended use cases include: active blogs (with complex editorial workflow), large directory sites, high volume eCommerce sites, and active user communities (e.g. forums). Most anything that would get you kicked off of shared hosting for consuming too many resources.
 
