@@ -14,6 +14,6 @@ Big diff, yes? If you figured out your Smartphone then you'll do fine with Cyber
 
 And if you love the command line, then please consider joining the CyberPanel team for a few hours a week! You may not realize that the open source community is made-up of people just like you. We need programmers, testers, documentation writers, and help answering inquiries.
 
-Who is behind CyberPanel? A small group of technical whiz kids with very big hearts.
+Who is behind CyberPanel? A small group of [technical whiz kids](../../graphs/contributors) with very big hearts.
 
 What can you do with CyberPanel? In Geek-Speak we call them Recommended [Use Cases](../wiki/Use-Cases).
