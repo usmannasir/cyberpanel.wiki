@@ -6,5 +6,5 @@ OK, you're back.
 
 [ToDO] Screenshot + instructions for pushing buttons.
 
-If you will be coding your website in PHP then you are good to go. If you will be installing one of our 1-Click apps such as WordPress then visit the list [the list of available apps]((Popular-Apps-1-Click-Install)) and click on the appropriate link.
+If you will be coding your website in PHP then you are good to go. If you will be installing one of our 1-Click apps such as WordPress then visit [the list of available apps](../Popular-Apps-1-Click-Install) and click on the appropriate link.
 
