@@ -16,4 +16,4 @@ And if you love the command line, then please consider joining the CyberPanel te
 
 Who is behind CyberPanel? A small group of technical whiz kids with very big hearts.
 
-What can you do with CyberPanel? In Geek-Speak we call them Recommended Use Cases.
+What can you do with CyberPanel? In Geek-Speak we call them Recommended [Use Cases](../wiki/Use-Cases).
