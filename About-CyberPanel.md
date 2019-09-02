@@ -4,9 +4,9 @@ CyberPanel is a control panel used for managing VPS and dedicated servers. It is
 
 This is what CyberPanel looks like when first installed (as of version___):
 
-TODO: Insert screenshot
+![CyberPanel Main Screen](https://github.com/usmannasir/cyberpanel/wiki/images/Home-CyberPanel.png)
 
-Compared to Voldemort the command line:
+Compared to the command line:
 
 TODO: Insert screenshot
 
